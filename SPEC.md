@@ -28,5 +28,8 @@ what it needs and stays plain Go.
 
 ## Done means
 
+- With a breaker threshold of three, three failures make the next call
+  return `ErrBreakerServiceUnavailable`. After the recovery interval, a
+  successful call returns its original result.
 - The boxes of the baseline's `checklists/library.md` are walked.
 - `make check` is green before every commit; `make ci` is green before every push.
