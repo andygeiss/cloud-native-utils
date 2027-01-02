@@ -423,7 +423,7 @@ make test-integration  # the tests behind the integration build tag
 
 ## Baseline deviations
 
-This library follows [Andy's engineering baseline](https://github.com/andygeiss/baseline).
+This library follows [Andy's engineering baseline](https://github.com/engineering-baseline/dev).
 Where it differs, it says so here.
 
 ### Third-party dependencies
@@ -497,4 +497,4 @@ Both keep the race detector, shuffling and the other build checks.
 Use `make ci-full` for production. A new checkout, changed build settings,
 sensitive paths and unmapped changes also run the full suite. Keep
 [the selector](scripts/testscope.go) in sync with the
-[engineering baseline](https://github.com/andygeiss/baseline/blob/v6.1.0/operations/ci.md#selecting-tests).
+[engineering baseline](https://github.com/engineering-baseline/dev/blob/v6.1.0/operations/ci.md#selecting-tests).
